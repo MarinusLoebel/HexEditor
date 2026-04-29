@@ -1,0 +1,27 @@
+# Build artifacts
+Debug/
+Release/
+.vs/
+x64/
+ipch/
+
+# Visual Studio IntelliSense cache (WICHTIG!)
+*.ipch
+*.VC.db
+*.VC.VC.opendb
+
+# Object/Library files
+*.obj
+*.lib
+*.exe
+*.pdb
+*.ilk
+
+# IDE settings
+.vscode/
+*.sln.DotSettings
+*.user
+
+# Temporary files
+*.tmp
+*.log

@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="HexEditor.vcxproj" Id="134d2b04-37f8-4bae-a01f-3d64045403fd" />
+</Solution>
